@@ -1,0 +1,238 @@
+/**
+ * MILAGRO DE VIDA COMMUNITY SERVICES, LLC
+ * Estilos Personalizados del Sistema
+ */
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #2c5aa0;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Badge personalizado */
+.badge-activo {
+    background-color: #28a745;
+}
+
+.badge-inactivo {
+    background-color: #6c757d;
+}
+
+.badge-pendiente {
+    background-color: #ffc107;
+}
+
+.badge-completado {
+    background-color: #17a2b8;
+}
+
+/* Cards especiales */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Tablas mejoradas */
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.table-actions {
+    white-space: nowrap;
+}
+
+.table-actions .btn {
+    margin: 0 2px;
+    padding: 5px 10px;
+    font-size: 0.875rem;
+}
+
+/* Formularios */
+.form-group.required label:after {
+    content: " *";
+    color: #dc3545;
+}
+
+.form-control:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #dee2e6;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -24px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #2c5aa0;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px #2c5aa0;
+}
+
+/* Mensajes y alertas */
+.alert-dismissible .btn-close {
+    padding: 0.75rem 1rem;
+}
+
+/* Botones personalizados */
+.btn-milagro {
+    background: linear-gradient(135deg, #2c5aa0, #4a90e2);
+    color: white;
+    border: none;
+}
+
+.btn-milagro:hover {
+    background: linear-gradient(135deg, #1a3d6b, #2c5aa0);
+    color: white;
+}
+
+/* Tarjetas de estadísticas */
+.stat-card {
+    transition: all 0.3s;
+}
+
+.stat-card:hover {
+    transform: scale(1.05);
+}
+
+/* Scroll suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Impresión */
+@media print {
+    .no-print,
+    .sidebar,
+    .top-navbar,
+    .btn {
+        display: none !important;
+    }
+    
+    body {
+        background: white;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #dee2e6;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stat-card {
+        margin-bottom: 15px;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* Utilidades adicionales */
+.text-primary-custom {
+    color: #2c5aa0 !important;
+}
+
+.bg-primary-custom {
+    background-color: #2c5aa0 !important;
+}
+
+.border-primary-custom {
+    border-color: #2c5aa0 !important;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.shadow-sm-custom {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+/* Iconos de estado */
+.status-icon {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.status-icon.active {
+    background-color: #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+}
+
+.status-icon.inactive {
+    background-color: #6c757d;
+}
+
+.status-icon.pending {
+    background-color: #ffc107;
+}
+
